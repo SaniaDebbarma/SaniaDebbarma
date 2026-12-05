@@ -29,6 +29,20 @@ here's a cup of tea ☕️ for those who came to check out my profile.
 - COD MW2
 - More...................
 
+
+---
+
+## Badges
+
+<div align="center">
+
+  <img src="./assets/badges/aws-educate-introduction-to-generative-ai-training-.png" width="180" alt="AWSBadge"/>
+  <img src="./assets/badges/aws-educate-machine-learning-foundations-training-b.png" width="180" alt="CISCO Badge"/>
+  <img src="./assets/badges/cyber-threat-management-2.png" width="180" alt="CISCO Badge"/>
+ 
+</div>
+
+
 ## 💻 Tech Stack
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
